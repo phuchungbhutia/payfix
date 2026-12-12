@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Build outputs
+dist/
+build/
+out/
+# Local data / secrets / logs
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+.DS_Store
